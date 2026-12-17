@@ -1,0 +1,24 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  formula:
+    runs-on: macos-latest
+    steps:
+      - name: Set up Homebrew (taps this repo)
+        uses: Homebrew/actions/setup-homebrew@master
+
+      - name: Style
+        run: brew style iamabrom/tap
+
+      - name: Audit
+        run: brew audit --strict iamabrom/tap/nmclean
+
+      - name: Install
+        run: brew install --verbose iamabrom/tap/nmclean
+
+      - name: Test
+        run: brew test --verbose iamabrom/tap/nmclean
