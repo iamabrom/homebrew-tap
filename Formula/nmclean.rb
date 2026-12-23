@@ -1,8 +1,8 @@
 class Nmclean < Formula
   desc "Find, review and delete node_modules folders to free disk space"
   homepage "https://github.com/iamabrom/nmclean"
-  url "https://github.com/iamabrom/nmclean/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "f3eef5b022cb15c6f7f090e028ec472bf3bc28ec41a0663e370fb37c08b59771"
+  url "https://github.com/iamabrom/nmclean/archive/refs/tags/v1.0.2.tar.gz"
+  sha256 "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
   license "MIT"
   head "https://github.com/iamabrom/nmclean.git", branch: "main"
 
